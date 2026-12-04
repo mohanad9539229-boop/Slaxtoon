@@ -3,7 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>SlaxToon - منصتك لتصفح المانهوا</title>
+    
+    <!-- العنوان الرئيسي المحسّن لمحركات البحث (SEO Title) -->
+    <title>SlaxToon - منصتك الأولى لقراءة وتصفح المانهوا الكورية المترجمة</title>
+
+    <!-- وسوم محركات البحث الأساسية والكلمات المفتاحية (SEO Meta Tags & Keywords) -->
+    <meta name="description" content="SlaxToon (سلاكس تون) هي منصتك الشاملة لاكتشاف ومتابعة وقراءة أحدث المانهوا الكورية والويب تون المترجمة للعربية مباشرة وبجودة عالية، مع نظام فلترة متقدم وقائمة مفضلة شخصية.">
+    <meta name="keywords" content="SlaxToon, سلاكس تون, مانهوا, قراءة مانهوا, مانهوا مترجمة, مانهوا كورية, ويب تون, مانجا, تصفح مانهوا, أفضل مانهوا, مانهوا أكشن, مانهوا خيال, مستحضر أرواح, مانهوا رومانسية, فصول مانهوا, قارئ مانهوا مباشر, Manhwa, Read Manhwa, Korean Manhwa, Webtoon, MangaLek, Manga Starz, TeamX, Azora">
+    <meta name="author" content="SlaxToon">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="language" content="Arabic">
+    <meta name="revisit-after" content="1 days">
+
+    <!-- وسوم المشاركة الاجتماعية (Open Graph / Facebook / Discord / WhatsApp) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="SlaxToon">
+    <meta property="og:title" content="SlaxToon - منصتك لتصفح وقراءة المانهوا الكورية المترجمة">
+    <meta property="og:description" content="اكتشف وتابع المانهوا الكورية المفضلة لديك مع نظام فلترة شامل، عجلة حظ للاقتراحات، وقارئ فصول مباشر داخل الموقع.">
+    <meta property="og:image" content="https://i.ibb.co/Ld9t5m5z/IMG-6664.jpg">
+    <meta property="og:locale" content="ar_AR">
+
+    <!-- وسوم بطاقات تويتر (Twitter Cards) -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SlaxToon - منصتك لتصفح وقراءة المانهوا">
+    <meta name="twitter:description" content="اكتشف وتابع أحدث المانهوا الكورية المترجمة للعربية مباشرة عبر SlaxToon.">
+    <meta name="twitter:image" content="https://i.ibb.co/Ld9t5m5z/IMG-6664.jpg">
+
+    <!-- البيانات المنظمة لمحركات البحث (Schema.org JSON-LD لظهور مميز في جوجل) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "SlaxToon",
+      "alternateName": ["سلاكس تون", "Slax Toon", "SlaxToon Manhwa"],
+      "description": "منصة عربية متخصصة لتصفح واكتشاف وقراءة المانهوا الكورية والويب تون المترجمة مباشرة مع أدوات تتبع الفصول والمفضلة.",
+      "inLanguage": "ar",
+      "genre": ["Manhwa", "Webtoon", "Action", "Fantasy", "Romance", "Adventure"],
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
 
     <!-- إعدادات تطبيق الآيفون (iOS PWA) -->
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -635,6 +680,32 @@
         .empty-state { grid-column: 1 / -1; text-align: center; padding: 4rem 1rem; color: var(--text-dim); }
         #importFileInput { display: none; }
 
+        /* تذييل SEO تعريفي متناسق */
+        .seo-footer {
+            margin-top: 2.5rem;
+            padding: 1.5rem 1rem;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            color: var(--text-dim);
+            font-size: 0.82rem;
+        }
+        .seo-footer strong { color: #fff; }
+        .seo-keywords-cloud {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px;
+            margin-top: 0.8rem;
+        }
+        .seo-keywords-cloud span {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--border-color);
+            padding: 3px 10px;
+            border-radius: 15px;
+            font-size: 0.74rem;
+            color: var(--text-dim);
+        }
+
         a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, .card:focus-visible, .tag-btn:focus-visible {
             outline: 2px solid var(--accent-hover);
             outline-offset: 2px;
@@ -650,7 +721,7 @@
         <header>
             <div class="header-content">
                 <h1>Slax<span>Toon</span> <i class="fa-solid fa-fire-flame-curved" style="font-size: 1.8rem;"></i></h1>
-                <p class="sub">اكتشف وتابع المانهوا الكورية مع نظام فلترة شامل، ثم اقرأ مباشرة داخل الموقع</p>
+                <p class="sub">اكتشف وتابع المانهوا الكورية والويب تون المترجمة مع نظام فلترة شامل، ثم اقرأ مباشرة داخل الموقع</p>
             </div>
         </header>
 
@@ -751,6 +822,20 @@
                     <i class="fa-solid fa-chevron-down"></i> تحميل المزيد
                 </button>
             </div>
+
+            <!-- تذييل تعريفي بالكلمات المفتاحية لتقوية أرشفة جوجل -->
+            <footer class="seo-footer">
+                <p><strong>SlaxToon (سلاكس تون)</strong> - دليلك ومنصتك العربية الشاملة لتصفح وقراءة أحدث أعمال المانهوا الكورية والويب تون المترجمة بسهولة وسرعة.</p>
+                <div class="seo-keywords-cloud">
+                    <span>قراءة مانهوا مترجمة</span>
+                    <span>مانهوا كورية</span>
+                    <span>ويب تون بالعربي</span>
+                    <span>أفضل مانهوا أكشن</span>
+                    <span>مانهوا خيال ومغامرة</span>
+                    <span>مستحضر أرواح</span>
+                    <span>SlaxToon Manhwa</span>
+                </div>
+            </footer>
 
         </div>
     </div>
@@ -1196,9 +1281,15 @@
             syncFullscreenButtonState();
         });
 
-        /* فحص مسار /view/ عند فتح الصفحة */
+        /* فحص مسار /view/ أو استعلام البحث عند فتح الصفحة */
         function checkInitialRoute() {
             const params = new URLSearchParams(window.location.search);
+            if (params.has('q')) {
+                const q = params.get('q');
+                document.getElementById('directSearchInput').value = q;
+                searchDirectManhwa();
+                return;
+            }
             if (window.location.pathname.includes('/view') || params.has('series')) {
                 const slug = params.get('series') || 'lu-bu-lifes-story-immortal-updates';
                 const ch = params.get('ch') || '1';
